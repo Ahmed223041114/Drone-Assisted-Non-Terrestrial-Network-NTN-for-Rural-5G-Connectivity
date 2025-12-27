@@ -1,0 +1,1 @@
+# Drone-Assisted-Non-Terrestrial-Network-NTN-for-Rural-5G-Connectivity
